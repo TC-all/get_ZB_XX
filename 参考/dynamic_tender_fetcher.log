@@ -1,0 +1,408 @@
+2025-08-26 11:23:38,117 - INFO - 在 C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe 找到Edge浏览器
+2025-08-26 11:23:38,118 - INFO - 正在启动Edge浏览器...
+2025-08-26 11:23:39,197 - INFO - Edge浏览器启动成功
+2025-08-26 11:23:39,198 - INFO - ===== 处理第1页 =====
+2025-08-26 11:23:39,198 - INFO - 正在访问页面: https://ggzyfw.fujian.gov.cn/business/list?current=1&size=20&type=GCJS&way=0
+2025-08-26 11:24:07,354 - INFO - 等待页面动态内容加载...
+2025-08-26 11:24:07,363 - INFO - 页面列表容器加载完成
+2025-08-26 11:24:12,372 - INFO - 页面列表项加载完成
+2025-08-26 11:24:12,377 - INFO - 成功获取第1页的动态HTML，长度: 79558 字符
+2025-08-26 11:24:12,385 - INFO - 第1页找到 20 个列表项目
+2025-08-26 11:24:12,409 - INFO - 第1页成功提取到20条招标公告信息
+2025-08-26 11:24:12,409 - INFO - 等待2.51秒后继续...
+2025-08-26 11:24:14,916 - INFO - ===== 处理第2页 =====
+2025-08-26 11:24:14,916 - INFO - 正在访问页面: https://ggzyfw.fujian.gov.cn/business/list?current=2&size=20&type=GCJS&way=0
+2025-08-26 11:24:18,167 - INFO - 等待页面动态内容加载...
+2025-08-26 11:24:18,173 - INFO - 页面列表容器加载完成
+2025-08-26 11:24:23,179 - INFO - 页面列表项加载完成
+2025-08-26 11:24:23,184 - INFO - 成功获取第2页的动态HTML，长度: 79558 字符
+2025-08-26 11:24:23,189 - INFO - 第2页找到 20 个列表项目
+2025-08-26 11:24:23,209 - INFO - 发现重复项目: 漳州市漳浦县城区污水处理厂设备更新工程招标公告 (URL: https://ggzyfw.fujian.gov.cn/business/detail?name=%E6%BC%B3%E5%B7%9E%E5%B8%82%E6%BC%B3%E6%B5%A6%E5%8E%BF%E5%9F%8E%E5%8C%BA%E6%B1%A1%E6%B0%B4%E5%A4%84%E7%90%86%E5%8E%82%E8%AE%BE%E5%A4%87%E6%9B%B4%E6%96%B0%E5%B7%A5%E7%A8%8B%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&cid=272153&type=GCJS)
+2025-08-26 11:24:23,210 - INFO - 发现重复项目: 松溪县总医院及分院改扩建项目-县域体检中心（茶平）改扩建工程监理 (URL: https://ggzyfw.fujian.gov.cn/business/detail?name=%E6%9D%BE%E6%BA%AA%E5%8E%BF%E6%80%BB%E5%8C%BB%E9%99%A2%E5%8F%8A%E5%88%86%E9%99%A2%E6%94%B9%E6%89%A9%E5%BB%BA%E9%A1%B9%E7%9B%AE-%E5%8E%BF%E5%9F%9F%E4%BD%93%E6%A3%80%E4%B8%AD%E5%BF%83%EF%BC%88%E8%8C%B6%E5%B9%B3%EF%BC%89%E6%94%B9%E6%89%A9%E5%BB%BA%E5%B7%A5%E7%A8%8B%E7%9B%91%E7%90%86&cid=272151&type=GCJS)
+2025-08-26 11:24:23,210 - INFO - 发现重复项目: 尤溪县联合镇2024年高标准农田建设新建及改造提升项目（二期） (URL: https://ggzyfw.fujian.gov.cn/business/detail?name=%E5%B0%A4%E6%BA%AA%E5%8E%BF%E8%81%94%E5%90%88%E9%95%872024%E5%B9%B4%E9%AB%98%E6%A0%87%E5%87%86%E5%86%9C%E7%94%B0%E5%BB%BA%E8%AE%BE%E6%96%B0%E5%BB%BA%E5%8F%8A%E6%94%B9%E9%80%A0%E6%8F%90%E5%8D%87%E9%A1%B9%E7%9B%AE%EF%BC%88%E4%BA%8C%E6%9C%9F%EF%BC%89&cid=272146&type=GCJS)
+2025-08-26 11:24:23,210 - INFO - 发现重复项目: 尤溪县城区教育体育基础设施提升工程包工程总承包 (URL: https://ggzyfw.fujian.gov.cn/business/detail?name=%E5%B0%A4%E6%BA%AA%E5%8E%BF%E5%9F%8E%E5%8C%BA%E6%95%99%E8%82%B2%E4%BD%93%E8%82%B2%E5%9F%BA%E7%A1%80%E8%AE%BE%E6%96%BD%E6%8F%90%E5%8D%87%E5%B7%A5%E7%A8%8B%E5%8C%85%E5%B7%A5%E7%A8%8B%E6%80%BB%E6%89%BF%E5%8C%85&cid=272145&type=GCJS)
+2025-08-26 11:24:23,211 - INFO - 发现重复项目: 台湾小镇提升改造工程（施工）招标公告 (URL: https://ggzyfw.fujian.gov.cn/business/detail?name=%E5%8F%B0%E6%B9%BE%E5%B0%8F%E9%95%87%E6%8F%90%E5%8D%87%E6%94%B9%E9%80%A0%E5%B7%A5%E7%A8%8B%EF%BC%88%E6%96%BD%E5%B7%A5%EF%BC%89%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&cid=272144&type=GCJS)
+2025-08-26 11:24:23,211 - INFO - 发现重复项目: 晋安湖东侧地块“三创”示范园-企业孵化中心项目（装修部分） (URL: https://ggzyfw.fujian.gov.cn/business/detail?name=%E6%99%8B%E5%AE%89%E6%B9%96%E4%B8%9C%E4%BE%A7%E5%9C%B0%E5%9D%97%E2%80%9C%E4%B8%89%E5%88%9B%E2%80%9D%E7%A4%BA%E8%8C%83%E5%9B%AD-%E4%BC%81%E4%B8%9A%E5%AD%B5%E5%8C%96%E4%B8%AD%E5%BF%83%E9%A1%B9%E7%9B%AE%EF%BC%88%E8%A3%85%E4%BF%AE%E9%83%A8%E5%88%86%EF%BC%89-%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&cid=272143&type=GCJS)
+2025-08-26 11:24:23,211 - INFO - 发现重复项目: 福清市龙田镇树下村2024年土地整治项目（施工） (URL: https://ggzyfw.fujian.gov.cn/business/detail?name=%E7%A6%8F%E6%B8%85%E5%B8%82%E9%BE%99%E7%94%B0%E9%95%87%E6%A0%91%E4%B8%8B%E6%9D%912024%E5%B9%B4%E5%9C%9F%E5%9C%B0%E6%95%B4%E6%B2%BB%E9%A1%B9%E7%9B%AE%EF%BC%88%E6%96%BD%E5%B7%A5%EF%BC%89-%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&cid=272139&type=GCJS)
+2025-08-26 11:24:23,212 - INFO - 发现重复项目: 安溪县医院长卿分院项目第二期二次装修工程 (URL: https://ggzyfw.fujian.gov.cn/business/detail?name=%E5%AE%89%E6%BA%AA%E5%8E%BF%E5%8C%BB%E9%99%A2%E9%95%BF%E5%8D%BF%E5%88%86%E9%99%A2%E9%A1%B9%E7%9B%AE%E7%AC%AC%E4%BA%8C%E6%9C%9F%E4%BA%8C%E6%AC%A1%E8%A3%85%E4%BF%AE%E5%B7%A5%E7%A8%8B%EF%BC%88%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A%EF%BC%89&cid=272137&type=GCJS)
+2025-08-26 11:24:23,212 - INFO - 发现重复项目: 宁德蕉城区好西乡农产品批发市场（洋中镇上坎村农产品集散中心） (URL: https://ggzyfw.fujian.gov.cn/business/detail?name=%E5%AE%81%E5%BE%B7%E8%95%89%E5%9F%8E%E5%8C%BA%E5%A5%BD%E8%A5%BF%E4%B9%A1%E5%86%9C%E4%BA%A7%E5%93%81%E6%89%B9%E5%8F%91%E5%B8%82%E5%9C%BA%EF%BC%88%E6%B4%8B%E4%B8%AD%E9%95%87%E4%B8%8A%E5%9D%8E%E6%9D%91%E5%86%9C%E4%BA%A7%E5%93%81%E9%9B%86%E6%95%A3%E4%B8%AD%E5%BF%83%EF%BC%89&cid=272127&type=GCJS)
+2025-08-26 11:24:23,212 - INFO - 发现重复项目: 美林街道湖安社区城中村治理村庄道路改造工程（施工） (URL: https://ggzyfw.fujian.gov.cn/business/detail?name=%E7%BE%8E%E6%9E%97%E8%A1%97%E9%81%93%E6%B9%96%E5%AE%89%E7%A4%BE%E5%8C%BA%E5%9F%8E%E4%B8%AD%E6%9D%91%E6%B2%BB%E7%90%86%E6%9D%91%E5%BA%84%E9%81%93%E8%B7%AF%E6%94%B9%E9%80%A0%E5%B7%A5%E7%A8%8B%EF%BC%88%E6%96%BD%E5%B7%A5%EF%BC%89&cid=272123&type=GCJS)
+2025-08-26 11:24:23,212 - INFO - 发现重复项目: 福建福海创石油化工有限公司芳烃装置优化节能改造项目高通量换热器招标公告 (URL: https://ggzyfw.fujian.gov.cn/business/detail?name=%E7%A6%8F%E5%BB%BA%E7%A6%8F%E6%B5%B7%E5%88%9B%E7%9F%B3%E6%B2%B9%E5%8C%96%E5%B7%A5%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E8%8A%B3%E7%83%83%E8%A3%85%E7%BD%AE%E4%BC%98%E5%8C%96%E8%8A%82%E8%83%BD%E6%94%B9%E9%80%A0%E9%A1%B9%E7%9B%AE%E9%AB%98%E9%80%9A%E9%87%8F%E6%8D%A2%E7%83%AD%E5%99%A8%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&cid=272121&type=GCJS)
+2025-08-26 11:24:23,213 - INFO - 发现重复项目: 政和县第一中学南门校区（高中部）建设项目方案、初步设计 (URL: https://ggzyfw.fujian.gov.cn/business/detail?name=%E6%94%BF%E5%92%8C%E5%8E%BF%E7%AC%AC%E4%B8%80%E4%B8%AD%E5%AD%A6%E5%8D%97%E9%97%A8%E6%A0%A1%E5%8C%BA%EF%BC%88%E9%AB%98%E4%B8%AD%E9%83%A8%EF%BC%89%E5%BB%BA%E8%AE%BE%E9%A1%B9%E7%9B%AE%E6%96%B9%E6%A1%88%E3%80%81%E5%88%9D%E6%AD%A5%E8%AE%BE%E8%AE%A1&cid=272119&type=GCJS)
+2025-08-26 11:24:23,213 - INFO - 发现重复项目: 片仔癀健康美妆园一期（5#~6#厂房、7#仓库、门卫一、门卫二、地下消防水池及水泵房）片仔癀健康美妆园一期（5#-6#厂房、7#仓库）电力工程 (URL: https://ggzyfw.fujian.gov.cn/business/detail?name=%E7%89%87%E4%BB%94%E7%99%80%E5%81%A5%E5%BA%B7%E7%BE%8E%E5%A6%86%E5%9B%AD%E4%B8%80%E6%9C%9F%EF%BC%885%23~6%23%E5%8E%82%E6%88%BF%E3%80%817%23%E4%BB%93%E5%BA%93%E3%80%81%E9%97%A8%E5%8D%AB%E4%B8%80%E3%80%81%E9%97%A8%E5%8D%AB%E4%BA%8C%E3%80%81%E5%9C%B0%E4%B8%8B%E6%B6%88%E9%98%B2%E6%B0%B4%E6%B1%A0%E5%8F%8A%E6%B0%B4%E6%B3%B5%E6%88%BF%EF%BC%89%E7%89%87%E4%BB%94%E7%99%80%E5%81%A5%E5%BA%B7%E7%BE%8E%E5%A6%86%E5%9B%AD%E4%B8%80%E6%9C%9F%EF%BC%885%23-6%23%E5%8E%82%E6%88%BF%E3%80%817%23%E4%BB%93%E5%BA%93%EF%BC%89%E7%94%B5%E5%8A%9B%E5%B7%A5%E7%A8%8B&cid=272114&type=GCJS)
+2025-08-26 11:24:23,213 - INFO - 发现重复项目: 长汀南大街历史文化街区保护提升项目（名城保护提升部分）建设运营一体化 (URL: https://ggzyfw.fujian.gov.cn/business/detail?name=%E9%95%BF%E6%B1%80%E5%8D%97%E5%A4%A7%E8%A1%97%E5%8E%86%E5%8F%B2%E6%96%87%E5%8C%96%E8%A1%97%E5%8C%BA%E4%BF%9D%E6%8A%A4%E6%8F%90%E5%8D%87%E9%A1%B9%E7%9B%AE%EF%BC%88%E5%90%8D%E5%9F%8E%E4%BF%9D%E6%8A%A4%E6%8F%90%E5%8D%87%E9%83%A8%E5%88%86%EF%BC%89%E5%BB%BA%E8%AE%BE%E8%BF%90%E8%90%A5%E4%B8%80%E4%BD%93%E5%8C%96&cid=272109&type=GCJS)
+2025-08-26 11:24:23,214 - INFO - 发现重复项目: 漳州台商区第一中学龙江校区（二期）施工监理招标公告 (URL: https://ggzyfw.fujian.gov.cn/business/detail?name=%E6%BC%B3%E5%B7%9E%E5%8F%B0%E5%95%86%E5%8C%BA%E7%AC%AC%E4%B8%80%E4%B8%AD%E5%AD%A6%E9%BE%99%E6%B1%9F%E6%A0%A1%E5%8C%BA%EF%BC%88%E4%BA%8C%E6%9C%9F%EF%BC%89%E6%96%BD%E5%B7%A5%E7%9B%91%E7%90%86%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&cid=272106&type=GCJS)
+2025-08-26 11:24:23,214 - INFO - 发现重复项目: 宁化县城南镇横锁村至肖家村道路硬化项目 (URL: https://ggzyfw.fujian.gov.cn/business/detail?name=%E5%AE%81%E5%8C%96%E5%8E%BF%E5%9F%8E%E5%8D%97%E9%95%87%E6%A8%AA%E9%94%81%E6%9D%91%E8%87%B3%E8%82%96%E5%AE%B6%E6%9D%91%E9%81%93%E8%B7%AF%E7%A1%AC%E5%8C%96%E9%A1%B9%E7%9B%AE&cid=272103&type=GCJS)
+2025-08-26 11:24:23,214 - INFO - 发现重复项目: 霞浦县城乡供水一体化工程七都溪渡头堰坝防渗加固项目（监理） (URL: https://ggzyfw.fujian.gov.cn/business/detail?name=%E9%9C%9E%E6%B5%A6%E5%8E%BF%E5%9F%8E%E4%B9%A1%E4%BE%9B%E6%B0%B4%E4%B8%80%E4%BD%93%E5%8C%96%E5%B7%A5%E7%A8%8B%E4%B8%83%E9%83%BD%E6%BA%AA%E6%B8%A1%E5%A4%B4%E5%A0%B0%E5%9D%9D%E9%98%B2%E6%B8%97%E5%8A%A0%E5%9B%BA%E9%A1%B9%E7%9B%AE%EF%BC%88%E7%9B%91%E7%90%86%EF%BC%89&cid=272096&type=GCJS)
+2025-08-26 11:24:23,215 - INFO - 发现重复项目: 霞浦县城乡供水一体化工程七都溪渡头堰坝防渗加固项目 (URL: https://ggzyfw.fujian.gov.cn/business/detail?name=%E9%9C%9E%E6%B5%A6%E5%8E%BF%E5%9F%8E%E4%B9%A1%E4%BE%9B%E6%B0%B4%E4%B8%80%E4%BD%93%E5%8C%96%E5%B7%A5%E7%A8%8B%E4%B8%83%E9%83%BD%E6%BA%AA%E6%B8%A1%E5%A4%B4%E5%A0%B0%E5%9D%9D%E9%98%B2%E6%B8%97%E5%8A%A0%E5%9B%BA%E9%A1%B9%E7%9B%AE&cid=272095&type=GCJS)
+2025-08-26 11:24:23,215 - INFO - 发现重复项目: 东山县行政事业单位及国有企业建筑分布式光伏资源开发项目（一期）－漳州市东山县屋顶太阳能资源开发项目工程总承包（EPC）（第二次）招标公告 (URL: https://ggzyfw.fujian.gov.cn/business/detail?name=%E4%B8%9C%E5%B1%B1%E5%8E%BF%E8%A1%8C%E6%94%BF%E4%BA%8B%E4%B8%9A%E5%8D%95%E4%BD%8D%E5%8F%8A%E5%9B%BD%E6%9C%89%E4%BC%81%E4%B8%9A%E5%BB%BA%E7%AD%91%E5%88%86%E5%B8%83%E5%BC%8F%E5%85%89%E4%BC%8F%E8%B5%84%E6%BA%90%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE%EF%BC%88%E4%B8%80%E6%9C%9F%EF%BC%89%EF%BC%8D%E6%BC%B3%E5%B7%9E%E5%B8%82%E4%B8%9C%E5%B1%B1%E5%8E%BF%E5%B1%8B%E9%A1%B6%E5%A4%AA%E9%98%B3%E8%83%BD%E8%B5%84%E6%BA%90%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE%E5%B7%A5%E7%A8%8B%E6%80%BB%E6%89%BF%E5%8C%85%EF%BC%88EPC%EF%BC%89%EF%BC%88%E7%AC%AC%E4%BA%8C%E6%AC%A1%EF%BC%89%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&cid=272093&type=GCJS)
+2025-08-26 11:24:23,215 - INFO - 发现重复项目: 福建医科大学乌山校区E教学楼装修改造项目全过程咨询 (URL: https://ggzyfw.fujian.gov.cn/business/detail?name=%E7%A6%8F%E5%BB%BA%E5%8C%BB%E7%A7%91%E5%A4%A7%E5%AD%A6%E4%B9%8C%E5%B1%B1%E6%A0%A1%E5%8C%BAE%E6%95%99%E5%AD%A6%E6%A5%BC%E8%A3%85%E4%BF%AE%E6%94%B9%E9%80%A0%E9%A1%B9%E7%9B%AE%E5%85%A8%E8%BF%87%E7%A8%8B%E5%92%A8%E8%AF%A2-%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&cid=272091&type=GCJS)
+2025-08-26 11:24:23,215 - WARNING - 第2页未提取到任何招标公告信息
+2025-08-26 11:24:23,216 - INFO - 等待2.06秒后继续...
+2025-08-26 11:24:25,271 - INFO - ===== 处理第3页 =====
+2025-08-26 11:24:25,272 - INFO - 正在访问页面: https://ggzyfw.fujian.gov.cn/business/list?current=3&size=20&type=GCJS&way=0
+2025-08-26 11:24:28,444 - INFO - 等待页面动态内容加载...
+2025-08-26 11:24:28,450 - INFO - 页面列表容器加载完成
+2025-08-26 11:24:33,455 - INFO - 页面列表项加载完成
+2025-08-26 11:24:33,460 - INFO - 成功获取第3页的动态HTML，长度: 79558 字符
+2025-08-26 11:24:33,466 - INFO - 第3页找到 20 个列表项目
+2025-08-26 11:24:33,485 - INFO - 发现重复项目: 漳州市漳浦县城区污水处理厂设备更新工程招标公告 (URL: https://ggzyfw.fujian.gov.cn/business/detail?name=%E6%BC%B3%E5%B7%9E%E5%B8%82%E6%BC%B3%E6%B5%A6%E5%8E%BF%E5%9F%8E%E5%8C%BA%E6%B1%A1%E6%B0%B4%E5%A4%84%E7%90%86%E5%8E%82%E8%AE%BE%E5%A4%87%E6%9B%B4%E6%96%B0%E5%B7%A5%E7%A8%8B%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&cid=272153&type=GCJS)
+2025-08-26 11:24:33,486 - INFO - 发现重复项目: 松溪县总医院及分院改扩建项目-县域体检中心（茶平）改扩建工程监理 (URL: https://ggzyfw.fujian.gov.cn/business/detail?name=%E6%9D%BE%E6%BA%AA%E5%8E%BF%E6%80%BB%E5%8C%BB%E9%99%A2%E5%8F%8A%E5%88%86%E9%99%A2%E6%94%B9%E6%89%A9%E5%BB%BA%E9%A1%B9%E7%9B%AE-%E5%8E%BF%E5%9F%9F%E4%BD%93%E6%A3%80%E4%B8%AD%E5%BF%83%EF%BC%88%E8%8C%B6%E5%B9%B3%EF%BC%89%E6%94%B9%E6%89%A9%E5%BB%BA%E5%B7%A5%E7%A8%8B%E7%9B%91%E7%90%86&cid=272151&type=GCJS)
+2025-08-26 11:24:33,486 - INFO - 发现重复项目: 尤溪县联合镇2024年高标准农田建设新建及改造提升项目（二期） (URL: https://ggzyfw.fujian.gov.cn/business/detail?name=%E5%B0%A4%E6%BA%AA%E5%8E%BF%E8%81%94%E5%90%88%E9%95%872024%E5%B9%B4%E9%AB%98%E6%A0%87%E5%87%86%E5%86%9C%E7%94%B0%E5%BB%BA%E8%AE%BE%E6%96%B0%E5%BB%BA%E5%8F%8A%E6%94%B9%E9%80%A0%E6%8F%90%E5%8D%87%E9%A1%B9%E7%9B%AE%EF%BC%88%E4%BA%8C%E6%9C%9F%EF%BC%89&cid=272146&type=GCJS)
+2025-08-26 11:24:33,487 - INFO - 发现重复项目: 尤溪县城区教育体育基础设施提升工程包工程总承包 (URL: https://ggzyfw.fujian.gov.cn/business/detail?name=%E5%B0%A4%E6%BA%AA%E5%8E%BF%E5%9F%8E%E5%8C%BA%E6%95%99%E8%82%B2%E4%BD%93%E8%82%B2%E5%9F%BA%E7%A1%80%E8%AE%BE%E6%96%BD%E6%8F%90%E5%8D%87%E5%B7%A5%E7%A8%8B%E5%8C%85%E5%B7%A5%E7%A8%8B%E6%80%BB%E6%89%BF%E5%8C%85&cid=272145&type=GCJS)
+2025-08-26 11:24:33,487 - INFO - 发现重复项目: 台湾小镇提升改造工程（施工）招标公告 (URL: https://ggzyfw.fujian.gov.cn/business/detail?name=%E5%8F%B0%E6%B9%BE%E5%B0%8F%E9%95%87%E6%8F%90%E5%8D%87%E6%94%B9%E9%80%A0%E5%B7%A5%E7%A8%8B%EF%BC%88%E6%96%BD%E5%B7%A5%EF%BC%89%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&cid=272144&type=GCJS)
+2025-08-26 11:24:33,487 - INFO - 发现重复项目: 晋安湖东侧地块“三创”示范园-企业孵化中心项目（装修部分） (URL: https://ggzyfw.fujian.gov.cn/business/detail?name=%E6%99%8B%E5%AE%89%E6%B9%96%E4%B8%9C%E4%BE%A7%E5%9C%B0%E5%9D%97%E2%80%9C%E4%B8%89%E5%88%9B%E2%80%9D%E7%A4%BA%E8%8C%83%E5%9B%AD-%E4%BC%81%E4%B8%9A%E5%AD%B5%E5%8C%96%E4%B8%AD%E5%BF%83%E9%A1%B9%E7%9B%AE%EF%BC%88%E8%A3%85%E4%BF%AE%E9%83%A8%E5%88%86%EF%BC%89-%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&cid=272143&type=GCJS)
+2025-08-26 11:24:33,488 - INFO - 发现重复项目: 福清市龙田镇树下村2024年土地整治项目（施工） (URL: https://ggzyfw.fujian.gov.cn/business/detail?name=%E7%A6%8F%E6%B8%85%E5%B8%82%E9%BE%99%E7%94%B0%E9%95%87%E6%A0%91%E4%B8%8B%E6%9D%912024%E5%B9%B4%E5%9C%9F%E5%9C%B0%E6%95%B4%E6%B2%BB%E9%A1%B9%E7%9B%AE%EF%BC%88%E6%96%BD%E5%B7%A5%EF%BC%89-%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&cid=272139&type=GCJS)
+2025-08-26 11:24:33,488 - INFO - 发现重复项目: 安溪县医院长卿分院项目第二期二次装修工程 (URL: https://ggzyfw.fujian.gov.cn/business/detail?name=%E5%AE%89%E6%BA%AA%E5%8E%BF%E5%8C%BB%E9%99%A2%E9%95%BF%E5%8D%BF%E5%88%86%E9%99%A2%E9%A1%B9%E7%9B%AE%E7%AC%AC%E4%BA%8C%E6%9C%9F%E4%BA%8C%E6%AC%A1%E8%A3%85%E4%BF%AE%E5%B7%A5%E7%A8%8B%EF%BC%88%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A%EF%BC%89&cid=272137&type=GCJS)
+2025-08-26 11:24:33,488 - INFO - 发现重复项目: 宁德蕉城区好西乡农产品批发市场（洋中镇上坎村农产品集散中心） (URL: https://ggzyfw.fujian.gov.cn/business/detail?name=%E5%AE%81%E5%BE%B7%E8%95%89%E5%9F%8E%E5%8C%BA%E5%A5%BD%E8%A5%BF%E4%B9%A1%E5%86%9C%E4%BA%A7%E5%93%81%E6%89%B9%E5%8F%91%E5%B8%82%E5%9C%BA%EF%BC%88%E6%B4%8B%E4%B8%AD%E9%95%87%E4%B8%8A%E5%9D%8E%E6%9D%91%E5%86%9C%E4%BA%A7%E5%93%81%E9%9B%86%E6%95%A3%E4%B8%AD%E5%BF%83%EF%BC%89&cid=272127&type=GCJS)
+2025-08-26 11:24:33,488 - INFO - 发现重复项目: 美林街道湖安社区城中村治理村庄道路改造工程（施工） (URL: https://ggzyfw.fujian.gov.cn/business/detail?name=%E7%BE%8E%E6%9E%97%E8%A1%97%E9%81%93%E6%B9%96%E5%AE%89%E7%A4%BE%E5%8C%BA%E5%9F%8E%E4%B8%AD%E6%9D%91%E6%B2%BB%E7%90%86%E6%9D%91%E5%BA%84%E9%81%93%E8%B7%AF%E6%94%B9%E9%80%A0%E5%B7%A5%E7%A8%8B%EF%BC%88%E6%96%BD%E5%B7%A5%EF%BC%89&cid=272123&type=GCJS)
+2025-08-26 11:24:33,489 - INFO - 发现重复项目: 福建福海创石油化工有限公司芳烃装置优化节能改造项目高通量换热器招标公告 (URL: https://ggzyfw.fujian.gov.cn/business/detail?name=%E7%A6%8F%E5%BB%BA%E7%A6%8F%E6%B5%B7%E5%88%9B%E7%9F%B3%E6%B2%B9%E5%8C%96%E5%B7%A5%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E8%8A%B3%E7%83%83%E8%A3%85%E7%BD%AE%E4%BC%98%E5%8C%96%E8%8A%82%E8%83%BD%E6%94%B9%E9%80%A0%E9%A1%B9%E7%9B%AE%E9%AB%98%E9%80%9A%E9%87%8F%E6%8D%A2%E7%83%AD%E5%99%A8%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&cid=272121&type=GCJS)
+2025-08-26 11:24:33,489 - INFO - 发现重复项目: 政和县第一中学南门校区（高中部）建设项目方案、初步设计 (URL: https://ggzyfw.fujian.gov.cn/business/detail?name=%E6%94%BF%E5%92%8C%E5%8E%BF%E7%AC%AC%E4%B8%80%E4%B8%AD%E5%AD%A6%E5%8D%97%E9%97%A8%E6%A0%A1%E5%8C%BA%EF%BC%88%E9%AB%98%E4%B8%AD%E9%83%A8%EF%BC%89%E5%BB%BA%E8%AE%BE%E9%A1%B9%E7%9B%AE%E6%96%B9%E6%A1%88%E3%80%81%E5%88%9D%E6%AD%A5%E8%AE%BE%E8%AE%A1&cid=272119&type=GCJS)
+2025-08-26 11:24:33,489 - INFO - 发现重复项目: 片仔癀健康美妆园一期（5#~6#厂房、7#仓库、门卫一、门卫二、地下消防水池及水泵房）片仔癀健康美妆园一期（5#-6#厂房、7#仓库）电力工程 (URL: https://ggzyfw.fujian.gov.cn/business/detail?name=%E7%89%87%E4%BB%94%E7%99%80%E5%81%A5%E5%BA%B7%E7%BE%8E%E5%A6%86%E5%9B%AD%E4%B8%80%E6%9C%9F%EF%BC%885%23~6%23%E5%8E%82%E6%88%BF%E3%80%817%23%E4%BB%93%E5%BA%93%E3%80%81%E9%97%A8%E5%8D%AB%E4%B8%80%E3%80%81%E9%97%A8%E5%8D%AB%E4%BA%8C%E3%80%81%E5%9C%B0%E4%B8%8B%E6%B6%88%E9%98%B2%E6%B0%B4%E6%B1%A0%E5%8F%8A%E6%B0%B4%E6%B3%B5%E6%88%BF%EF%BC%89%E7%89%87%E4%BB%94%E7%99%80%E5%81%A5%E5%BA%B7%E7%BE%8E%E5%A6%86%E5%9B%AD%E4%B8%80%E6%9C%9F%EF%BC%885%23-6%23%E5%8E%82%E6%88%BF%E3%80%817%23%E4%BB%93%E5%BA%93%EF%BC%89%E7%94%B5%E5%8A%9B%E5%B7%A5%E7%A8%8B&cid=272114&type=GCJS)
+2025-08-26 11:24:33,490 - INFO - 发现重复项目: 长汀南大街历史文化街区保护提升项目（名城保护提升部分）建设运营一体化 (URL: https://ggzyfw.fujian.gov.cn/business/detail?name=%E9%95%BF%E6%B1%80%E5%8D%97%E5%A4%A7%E8%A1%97%E5%8E%86%E5%8F%B2%E6%96%87%E5%8C%96%E8%A1%97%E5%8C%BA%E4%BF%9D%E6%8A%A4%E6%8F%90%E5%8D%87%E9%A1%B9%E7%9B%AE%EF%BC%88%E5%90%8D%E5%9F%8E%E4%BF%9D%E6%8A%A4%E6%8F%90%E5%8D%87%E9%83%A8%E5%88%86%EF%BC%89%E5%BB%BA%E8%AE%BE%E8%BF%90%E8%90%A5%E4%B8%80%E4%BD%93%E5%8C%96&cid=272109&type=GCJS)
+2025-08-26 11:24:33,490 - INFO - 发现重复项目: 漳州台商区第一中学龙江校区（二期）施工监理招标公告 (URL: https://ggzyfw.fujian.gov.cn/business/detail?name=%E6%BC%B3%E5%B7%9E%E5%8F%B0%E5%95%86%E5%8C%BA%E7%AC%AC%E4%B8%80%E4%B8%AD%E5%AD%A6%E9%BE%99%E6%B1%9F%E6%A0%A1%E5%8C%BA%EF%BC%88%E4%BA%8C%E6%9C%9F%EF%BC%89%E6%96%BD%E5%B7%A5%E7%9B%91%E7%90%86%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&cid=272106&type=GCJS)
+2025-08-26 11:24:33,490 - INFO - 发现重复项目: 宁化县城南镇横锁村至肖家村道路硬化项目 (URL: https://ggzyfw.fujian.gov.cn/business/detail?name=%E5%AE%81%E5%8C%96%E5%8E%BF%E5%9F%8E%E5%8D%97%E9%95%87%E6%A8%AA%E9%94%81%E6%9D%91%E8%87%B3%E8%82%96%E5%AE%B6%E6%9D%91%E9%81%93%E8%B7%AF%E7%A1%AC%E5%8C%96%E9%A1%B9%E7%9B%AE&cid=272103&type=GCJS)
+2025-08-26 11:24:33,490 - INFO - 发现重复项目: 霞浦县城乡供水一体化工程七都溪渡头堰坝防渗加固项目（监理） (URL: https://ggzyfw.fujian.gov.cn/business/detail?name=%E9%9C%9E%E6%B5%A6%E5%8E%BF%E5%9F%8E%E4%B9%A1%E4%BE%9B%E6%B0%B4%E4%B8%80%E4%BD%93%E5%8C%96%E5%B7%A5%E7%A8%8B%E4%B8%83%E9%83%BD%E6%BA%AA%E6%B8%A1%E5%A4%B4%E5%A0%B0%E5%9D%9D%E9%98%B2%E6%B8%97%E5%8A%A0%E5%9B%BA%E9%A1%B9%E7%9B%AE%EF%BC%88%E7%9B%91%E7%90%86%EF%BC%89&cid=272096&type=GCJS)
+2025-08-26 11:24:33,491 - INFO - 发现重复项目: 霞浦县城乡供水一体化工程七都溪渡头堰坝防渗加固项目 (URL: https://ggzyfw.fujian.gov.cn/business/detail?name=%E9%9C%9E%E6%B5%A6%E5%8E%BF%E5%9F%8E%E4%B9%A1%E4%BE%9B%E6%B0%B4%E4%B8%80%E4%BD%93%E5%8C%96%E5%B7%A5%E7%A8%8B%E4%B8%83%E9%83%BD%E6%BA%AA%E6%B8%A1%E5%A4%B4%E5%A0%B0%E5%9D%9D%E9%98%B2%E6%B8%97%E5%8A%A0%E5%9B%BA%E9%A1%B9%E7%9B%AE&cid=272095&type=GCJS)
+2025-08-26 11:24:33,491 - INFO - 发现重复项目: 东山县行政事业单位及国有企业建筑分布式光伏资源开发项目（一期）－漳州市东山县屋顶太阳能资源开发项目工程总承包（EPC）（第二次）招标公告 (URL: https://ggzyfw.fujian.gov.cn/business/detail?name=%E4%B8%9C%E5%B1%B1%E5%8E%BF%E8%A1%8C%E6%94%BF%E4%BA%8B%E4%B8%9A%E5%8D%95%E4%BD%8D%E5%8F%8A%E5%9B%BD%E6%9C%89%E4%BC%81%E4%B8%9A%E5%BB%BA%E7%AD%91%E5%88%86%E5%B8%83%E5%BC%8F%E5%85%89%E4%BC%8F%E8%B5%84%E6%BA%90%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE%EF%BC%88%E4%B8%80%E6%9C%9F%EF%BC%89%EF%BC%8D%E6%BC%B3%E5%B7%9E%E5%B8%82%E4%B8%9C%E5%B1%B1%E5%8E%BF%E5%B1%8B%E9%A1%B6%E5%A4%AA%E9%98%B3%E8%83%BD%E8%B5%84%E6%BA%90%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE%E5%B7%A5%E7%A8%8B%E6%80%BB%E6%89%BF%E5%8C%85%EF%BC%88EPC%EF%BC%89%EF%BC%88%E7%AC%AC%E4%BA%8C%E6%AC%A1%EF%BC%89%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&cid=272093&type=GCJS)
+2025-08-26 11:24:33,491 - INFO - 发现重复项目: 福建医科大学乌山校区E教学楼装修改造项目全过程咨询 (URL: https://ggzyfw.fujian.gov.cn/business/detail?name=%E7%A6%8F%E5%BB%BA%E5%8C%BB%E7%A7%91%E5%A4%A7%E5%AD%A6%E4%B9%8C%E5%B1%B1%E6%A0%A1%E5%8C%BAE%E6%95%99%E5%AD%A6%E6%A5%BC%E8%A3%85%E4%BF%AE%E6%94%B9%E9%80%A0%E9%A1%B9%E7%9B%AE%E5%85%A8%E8%BF%87%E7%A8%8B%E5%92%A8%E8%AF%A2-%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&cid=272091&type=GCJS)
+2025-08-26 11:24:33,492 - WARNING - 第3页未提取到任何招标公告信息
+2025-08-26 11:24:33,492 - INFO - 等待2.58秒后继续...
+2025-08-26 11:24:36,069 - INFO - ===== 处理第4页 =====
+2025-08-26 11:24:36,069 - INFO - 正在访问页面: https://ggzyfw.fujian.gov.cn/business/list?current=4&size=20&type=GCJS&way=0
+2025-08-26 11:24:39,219 - INFO - 等待页面动态内容加载...
+2025-08-26 11:24:39,225 - INFO - 页面列表容器加载完成
+2025-08-26 11:24:44,230 - INFO - 页面列表项加载完成
+2025-08-26 11:24:44,235 - INFO - 成功获取第4页的动态HTML，长度: 79558 字符
+2025-08-26 11:24:44,239 - INFO - 第4页找到 20 个列表项目
+2025-08-26 11:24:44,259 - INFO - 发现重复项目: 漳州市漳浦县城区污水处理厂设备更新工程招标公告 (URL: https://ggzyfw.fujian.gov.cn/business/detail?name=%E6%BC%B3%E5%B7%9E%E5%B8%82%E6%BC%B3%E6%B5%A6%E5%8E%BF%E5%9F%8E%E5%8C%BA%E6%B1%A1%E6%B0%B4%E5%A4%84%E7%90%86%E5%8E%82%E8%AE%BE%E5%A4%87%E6%9B%B4%E6%96%B0%E5%B7%A5%E7%A8%8B%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&cid=272153&type=GCJS)
+2025-08-26 11:24:44,260 - INFO - 发现重复项目: 松溪县总医院及分院改扩建项目-县域体检中心（茶平）改扩建工程监理 (URL: https://ggzyfw.fujian.gov.cn/business/detail?name=%E6%9D%BE%E6%BA%AA%E5%8E%BF%E6%80%BB%E5%8C%BB%E9%99%A2%E5%8F%8A%E5%88%86%E9%99%A2%E6%94%B9%E6%89%A9%E5%BB%BA%E9%A1%B9%E7%9B%AE-%E5%8E%BF%E5%9F%9F%E4%BD%93%E6%A3%80%E4%B8%AD%E5%BF%83%EF%BC%88%E8%8C%B6%E5%B9%B3%EF%BC%89%E6%94%B9%E6%89%A9%E5%BB%BA%E5%B7%A5%E7%A8%8B%E7%9B%91%E7%90%86&cid=272151&type=GCJS)
+2025-08-26 11:24:44,260 - INFO - 发现重复项目: 尤溪县联合镇2024年高标准农田建设新建及改造提升项目（二期） (URL: https://ggzyfw.fujian.gov.cn/business/detail?name=%E5%B0%A4%E6%BA%AA%E5%8E%BF%E8%81%94%E5%90%88%E9%95%872024%E5%B9%B4%E9%AB%98%E6%A0%87%E5%87%86%E5%86%9C%E7%94%B0%E5%BB%BA%E8%AE%BE%E6%96%B0%E5%BB%BA%E5%8F%8A%E6%94%B9%E9%80%A0%E6%8F%90%E5%8D%87%E9%A1%B9%E7%9B%AE%EF%BC%88%E4%BA%8C%E6%9C%9F%EF%BC%89&cid=272146&type=GCJS)
+2025-08-26 11:24:44,260 - INFO - 发现重复项目: 尤溪县城区教育体育基础设施提升工程包工程总承包 (URL: https://ggzyfw.fujian.gov.cn/business/detail?name=%E5%B0%A4%E6%BA%AA%E5%8E%BF%E5%9F%8E%E5%8C%BA%E6%95%99%E8%82%B2%E4%BD%93%E8%82%B2%E5%9F%BA%E7%A1%80%E8%AE%BE%E6%96%BD%E6%8F%90%E5%8D%87%E5%B7%A5%E7%A8%8B%E5%8C%85%E5%B7%A5%E7%A8%8B%E6%80%BB%E6%89%BF%E5%8C%85&cid=272145&type=GCJS)
+2025-08-26 11:24:44,261 - INFO - 发现重复项目: 台湾小镇提升改造工程（施工）招标公告 (URL: https://ggzyfw.fujian.gov.cn/business/detail?name=%E5%8F%B0%E6%B9%BE%E5%B0%8F%E9%95%87%E6%8F%90%E5%8D%87%E6%94%B9%E9%80%A0%E5%B7%A5%E7%A8%8B%EF%BC%88%E6%96%BD%E5%B7%A5%EF%BC%89%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&cid=272144&type=GCJS)
+2025-08-26 11:24:44,261 - INFO - 发现重复项目: 晋安湖东侧地块“三创”示范园-企业孵化中心项目（装修部分） (URL: https://ggzyfw.fujian.gov.cn/business/detail?name=%E6%99%8B%E5%AE%89%E6%B9%96%E4%B8%9C%E4%BE%A7%E5%9C%B0%E5%9D%97%E2%80%9C%E4%B8%89%E5%88%9B%E2%80%9D%E7%A4%BA%E8%8C%83%E5%9B%AD-%E4%BC%81%E4%B8%9A%E5%AD%B5%E5%8C%96%E4%B8%AD%E5%BF%83%E9%A1%B9%E7%9B%AE%EF%BC%88%E8%A3%85%E4%BF%AE%E9%83%A8%E5%88%86%EF%BC%89-%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&cid=272143&type=GCJS)
+2025-08-26 11:24:44,261 - INFO - 发现重复项目: 福清市龙田镇树下村2024年土地整治项目（施工） (URL: https://ggzyfw.fujian.gov.cn/business/detail?name=%E7%A6%8F%E6%B8%85%E5%B8%82%E9%BE%99%E7%94%B0%E9%95%87%E6%A0%91%E4%B8%8B%E6%9D%912024%E5%B9%B4%E5%9C%9F%E5%9C%B0%E6%95%B4%E6%B2%BB%E9%A1%B9%E7%9B%AE%EF%BC%88%E6%96%BD%E5%B7%A5%EF%BC%89-%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&cid=272139&type=GCJS)
+2025-08-26 11:24:44,261 - INFO - 发现重复项目: 安溪县医院长卿分院项目第二期二次装修工程 (URL: https://ggzyfw.fujian.gov.cn/business/detail?name=%E5%AE%89%E6%BA%AA%E5%8E%BF%E5%8C%BB%E9%99%A2%E9%95%BF%E5%8D%BF%E5%88%86%E9%99%A2%E9%A1%B9%E7%9B%AE%E7%AC%AC%E4%BA%8C%E6%9C%9F%E4%BA%8C%E6%AC%A1%E8%A3%85%E4%BF%AE%E5%B7%A5%E7%A8%8B%EF%BC%88%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A%EF%BC%89&cid=272137&type=GCJS)
+2025-08-26 11:24:44,262 - INFO - 发现重复项目: 宁德蕉城区好西乡农产品批发市场（洋中镇上坎村农产品集散中心） (URL: https://ggzyfw.fujian.gov.cn/business/detail?name=%E5%AE%81%E5%BE%B7%E8%95%89%E5%9F%8E%E5%8C%BA%E5%A5%BD%E8%A5%BF%E4%B9%A1%E5%86%9C%E4%BA%A7%E5%93%81%E6%89%B9%E5%8F%91%E5%B8%82%E5%9C%BA%EF%BC%88%E6%B4%8B%E4%B8%AD%E9%95%87%E4%B8%8A%E5%9D%8E%E6%9D%91%E5%86%9C%E4%BA%A7%E5%93%81%E9%9B%86%E6%95%A3%E4%B8%AD%E5%BF%83%EF%BC%89&cid=272127&type=GCJS)
+2025-08-26 11:24:44,262 - INFO - 发现重复项目: 美林街道湖安社区城中村治理村庄道路改造工程（施工） (URL: https://ggzyfw.fujian.gov.cn/business/detail?name=%E7%BE%8E%E6%9E%97%E8%A1%97%E9%81%93%E6%B9%96%E5%AE%89%E7%A4%BE%E5%8C%BA%E5%9F%8E%E4%B8%AD%E6%9D%91%E6%B2%BB%E7%90%86%E6%9D%91%E5%BA%84%E9%81%93%E8%B7%AF%E6%94%B9%E9%80%A0%E5%B7%A5%E7%A8%8B%EF%BC%88%E6%96%BD%E5%B7%A5%EF%BC%89&cid=272123&type=GCJS)
+2025-08-26 11:24:44,262 - INFO - 发现重复项目: 福建福海创石油化工有限公司芳烃装置优化节能改造项目高通量换热器招标公告 (URL: https://ggzyfw.fujian.gov.cn/business/detail?name=%E7%A6%8F%E5%BB%BA%E7%A6%8F%E6%B5%B7%E5%88%9B%E7%9F%B3%E6%B2%B9%E5%8C%96%E5%B7%A5%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E8%8A%B3%E7%83%83%E8%A3%85%E7%BD%AE%E4%BC%98%E5%8C%96%E8%8A%82%E8%83%BD%E6%94%B9%E9%80%A0%E9%A1%B9%E7%9B%AE%E9%AB%98%E9%80%9A%E9%87%8F%E6%8D%A2%E7%83%AD%E5%99%A8%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&cid=272121&type=GCJS)
+2025-08-26 11:24:44,263 - INFO - 发现重复项目: 政和县第一中学南门校区（高中部）建设项目方案、初步设计 (URL: https://ggzyfw.fujian.gov.cn/business/detail?name=%E6%94%BF%E5%92%8C%E5%8E%BF%E7%AC%AC%E4%B8%80%E4%B8%AD%E5%AD%A6%E5%8D%97%E9%97%A8%E6%A0%A1%E5%8C%BA%EF%BC%88%E9%AB%98%E4%B8%AD%E9%83%A8%EF%BC%89%E5%BB%BA%E8%AE%BE%E9%A1%B9%E7%9B%AE%E6%96%B9%E6%A1%88%E3%80%81%E5%88%9D%E6%AD%A5%E8%AE%BE%E8%AE%A1&cid=272119&type=GCJS)
+2025-08-26 11:24:44,263 - INFO - 发现重复项目: 片仔癀健康美妆园一期（5#~6#厂房、7#仓库、门卫一、门卫二、地下消防水池及水泵房）片仔癀健康美妆园一期（5#-6#厂房、7#仓库）电力工程 (URL: https://ggzyfw.fujian.gov.cn/business/detail?name=%E7%89%87%E4%BB%94%E7%99%80%E5%81%A5%E5%BA%B7%E7%BE%8E%E5%A6%86%E5%9B%AD%E4%B8%80%E6%9C%9F%EF%BC%885%23~6%23%E5%8E%82%E6%88%BF%E3%80%817%23%E4%BB%93%E5%BA%93%E3%80%81%E9%97%A8%E5%8D%AB%E4%B8%80%E3%80%81%E9%97%A8%E5%8D%AB%E4%BA%8C%E3%80%81%E5%9C%B0%E4%B8%8B%E6%B6%88%E9%98%B2%E6%B0%B4%E6%B1%A0%E5%8F%8A%E6%B0%B4%E6%B3%B5%E6%88%BF%EF%BC%89%E7%89%87%E4%BB%94%E7%99%80%E5%81%A5%E5%BA%B7%E7%BE%8E%E5%A6%86%E5%9B%AD%E4%B8%80%E6%9C%9F%EF%BC%885%23-6%23%E5%8E%82%E6%88%BF%E3%80%817%23%E4%BB%93%E5%BA%93%EF%BC%89%E7%94%B5%E5%8A%9B%E5%B7%A5%E7%A8%8B&cid=272114&type=GCJS)
+2025-08-26 11:24:44,263 - INFO - 发现重复项目: 长汀南大街历史文化街区保护提升项目（名城保护提升部分）建设运营一体化 (URL: https://ggzyfw.fujian.gov.cn/business/detail?name=%E9%95%BF%E6%B1%80%E5%8D%97%E5%A4%A7%E8%A1%97%E5%8E%86%E5%8F%B2%E6%96%87%E5%8C%96%E8%A1%97%E5%8C%BA%E4%BF%9D%E6%8A%A4%E6%8F%90%E5%8D%87%E9%A1%B9%E7%9B%AE%EF%BC%88%E5%90%8D%E5%9F%8E%E4%BF%9D%E6%8A%A4%E6%8F%90%E5%8D%87%E9%83%A8%E5%88%86%EF%BC%89%E5%BB%BA%E8%AE%BE%E8%BF%90%E8%90%A5%E4%B8%80%E4%BD%93%E5%8C%96&cid=272109&type=GCJS)
+2025-08-26 11:24:44,264 - INFO - 发现重复项目: 漳州台商区第一中学龙江校区（二期）施工监理招标公告 (URL: https://ggzyfw.fujian.gov.cn/business/detail?name=%E6%BC%B3%E5%B7%9E%E5%8F%B0%E5%95%86%E5%8C%BA%E7%AC%AC%E4%B8%80%E4%B8%AD%E5%AD%A6%E9%BE%99%E6%B1%9F%E6%A0%A1%E5%8C%BA%EF%BC%88%E4%BA%8C%E6%9C%9F%EF%BC%89%E6%96%BD%E5%B7%A5%E7%9B%91%E7%90%86%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&cid=272106&type=GCJS)
+2025-08-26 11:24:44,264 - INFO - 发现重复项目: 宁化县城南镇横锁村至肖家村道路硬化项目 (URL: https://ggzyfw.fujian.gov.cn/business/detail?name=%E5%AE%81%E5%8C%96%E5%8E%BF%E5%9F%8E%E5%8D%97%E9%95%87%E6%A8%AA%E9%94%81%E6%9D%91%E8%87%B3%E8%82%96%E5%AE%B6%E6%9D%91%E9%81%93%E8%B7%AF%E7%A1%AC%E5%8C%96%E9%A1%B9%E7%9B%AE&cid=272103&type=GCJS)
+2025-08-26 11:24:44,264 - INFO - 发现重复项目: 霞浦县城乡供水一体化工程七都溪渡头堰坝防渗加固项目（监理） (URL: https://ggzyfw.fujian.gov.cn/business/detail?name=%E9%9C%9E%E6%B5%A6%E5%8E%BF%E5%9F%8E%E4%B9%A1%E4%BE%9B%E6%B0%B4%E4%B8%80%E4%BD%93%E5%8C%96%E5%B7%A5%E7%A8%8B%E4%B8%83%E9%83%BD%E6%BA%AA%E6%B8%A1%E5%A4%B4%E5%A0%B0%E5%9D%9D%E9%98%B2%E6%B8%97%E5%8A%A0%E5%9B%BA%E9%A1%B9%E7%9B%AE%EF%BC%88%E7%9B%91%E7%90%86%EF%BC%89&cid=272096&type=GCJS)
+2025-08-26 11:24:44,264 - INFO - 发现重复项目: 霞浦县城乡供水一体化工程七都溪渡头堰坝防渗加固项目 (URL: https://ggzyfw.fujian.gov.cn/business/detail?name=%E9%9C%9E%E6%B5%A6%E5%8E%BF%E5%9F%8E%E4%B9%A1%E4%BE%9B%E6%B0%B4%E4%B8%80%E4%BD%93%E5%8C%96%E5%B7%A5%E7%A8%8B%E4%B8%83%E9%83%BD%E6%BA%AA%E6%B8%A1%E5%A4%B4%E5%A0%B0%E5%9D%9D%E9%98%B2%E6%B8%97%E5%8A%A0%E5%9B%BA%E9%A1%B9%E7%9B%AE&cid=272095&type=GCJS)
+2025-08-26 11:24:44,265 - INFO - 发现重复项目: 东山县行政事业单位及国有企业建筑分布式光伏资源开发项目（一期）－漳州市东山县屋顶太阳能资源开发项目工程总承包（EPC）（第二次）招标公告 (URL: https://ggzyfw.fujian.gov.cn/business/detail?name=%E4%B8%9C%E5%B1%B1%E5%8E%BF%E8%A1%8C%E6%94%BF%E4%BA%8B%E4%B8%9A%E5%8D%95%E4%BD%8D%E5%8F%8A%E5%9B%BD%E6%9C%89%E4%BC%81%E4%B8%9A%E5%BB%BA%E7%AD%91%E5%88%86%E5%B8%83%E5%BC%8F%E5%85%89%E4%BC%8F%E8%B5%84%E6%BA%90%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE%EF%BC%88%E4%B8%80%E6%9C%9F%EF%BC%89%EF%BC%8D%E6%BC%B3%E5%B7%9E%E5%B8%82%E4%B8%9C%E5%B1%B1%E5%8E%BF%E5%B1%8B%E9%A1%B6%E5%A4%AA%E9%98%B3%E8%83%BD%E8%B5%84%E6%BA%90%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE%E5%B7%A5%E7%A8%8B%E6%80%BB%E6%89%BF%E5%8C%85%EF%BC%88EPC%EF%BC%89%EF%BC%88%E7%AC%AC%E4%BA%8C%E6%AC%A1%EF%BC%89%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&cid=272093&type=GCJS)
+2025-08-26 11:24:44,265 - INFO - 发现重复项目: 福建医科大学乌山校区E教学楼装修改造项目全过程咨询 (URL: https://ggzyfw.fujian.gov.cn/business/detail?name=%E7%A6%8F%E5%BB%BA%E5%8C%BB%E7%A7%91%E5%A4%A7%E5%AD%A6%E4%B9%8C%E5%B1%B1%E6%A0%A1%E5%8C%BAE%E6%95%99%E5%AD%A6%E6%A5%BC%E8%A3%85%E4%BF%AE%E6%94%B9%E9%80%A0%E9%A1%B9%E7%9B%AE%E5%85%A8%E8%BF%87%E7%A8%8B%E5%92%A8%E8%AF%A2-%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&cid=272091&type=GCJS)
+2025-08-26 11:24:44,265 - WARNING - 第4页未提取到任何招标公告信息
+2025-08-26 11:24:44,265 - INFO - 等待2.60秒后继续...
+2025-08-26 11:24:46,865 - INFO - ===== 处理第5页 =====
+2025-08-26 11:24:46,866 - INFO - 正在访问页面: https://ggzyfw.fujian.gov.cn/business/list?current=5&size=20&type=GCJS&way=0
+2025-08-26 11:24:50,017 - INFO - 等待页面动态内容加载...
+2025-08-26 11:24:50,023 - INFO - 页面列表容器加载完成
+2025-08-26 11:24:55,029 - INFO - 页面列表项加载完成
+2025-08-26 11:24:55,035 - INFO - 成功获取第5页的动态HTML，长度: 79558 字符
+2025-08-26 11:24:55,039 - INFO - 第5页找到 20 个列表项目
+2025-08-26 11:24:55,059 - INFO - 发现重复项目: 漳州市漳浦县城区污水处理厂设备更新工程招标公告 (URL: https://ggzyfw.fujian.gov.cn/business/detail?name=%E6%BC%B3%E5%B7%9E%E5%B8%82%E6%BC%B3%E6%B5%A6%E5%8E%BF%E5%9F%8E%E5%8C%BA%E6%B1%A1%E6%B0%B4%E5%A4%84%E7%90%86%E5%8E%82%E8%AE%BE%E5%A4%87%E6%9B%B4%E6%96%B0%E5%B7%A5%E7%A8%8B%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&cid=272153&type=GCJS)
+2025-08-26 11:24:55,060 - INFO - 发现重复项目: 松溪县总医院及分院改扩建项目-县域体检中心（茶平）改扩建工程监理 (URL: https://ggzyfw.fujian.gov.cn/business/detail?name=%E6%9D%BE%E6%BA%AA%E5%8E%BF%E6%80%BB%E5%8C%BB%E9%99%A2%E5%8F%8A%E5%88%86%E9%99%A2%E6%94%B9%E6%89%A9%E5%BB%BA%E9%A1%B9%E7%9B%AE-%E5%8E%BF%E5%9F%9F%E4%BD%93%E6%A3%80%E4%B8%AD%E5%BF%83%EF%BC%88%E8%8C%B6%E5%B9%B3%EF%BC%89%E6%94%B9%E6%89%A9%E5%BB%BA%E5%B7%A5%E7%A8%8B%E7%9B%91%E7%90%86&cid=272151&type=GCJS)
+2025-08-26 11:24:55,060 - INFO - 发现重复项目: 尤溪县联合镇2024年高标准农田建设新建及改造提升项目（二期） (URL: https://ggzyfw.fujian.gov.cn/business/detail?name=%E5%B0%A4%E6%BA%AA%E5%8E%BF%E8%81%94%E5%90%88%E9%95%872024%E5%B9%B4%E9%AB%98%E6%A0%87%E5%87%86%E5%86%9C%E7%94%B0%E5%BB%BA%E8%AE%BE%E6%96%B0%E5%BB%BA%E5%8F%8A%E6%94%B9%E9%80%A0%E6%8F%90%E5%8D%87%E9%A1%B9%E7%9B%AE%EF%BC%88%E4%BA%8C%E6%9C%9F%EF%BC%89&cid=272146&type=GCJS)
+2025-08-26 11:24:55,060 - INFO - 发现重复项目: 尤溪县城区教育体育基础设施提升工程包工程总承包 (URL: https://ggzyfw.fujian.gov.cn/business/detail?name=%E5%B0%A4%E6%BA%AA%E5%8E%BF%E5%9F%8E%E5%8C%BA%E6%95%99%E8%82%B2%E4%BD%93%E8%82%B2%E5%9F%BA%E7%A1%80%E8%AE%BE%E6%96%BD%E6%8F%90%E5%8D%87%E5%B7%A5%E7%A8%8B%E5%8C%85%E5%B7%A5%E7%A8%8B%E6%80%BB%E6%89%BF%E5%8C%85&cid=272145&type=GCJS)
+2025-08-26 11:24:55,060 - INFO - 发现重复项目: 台湾小镇提升改造工程（施工）招标公告 (URL: https://ggzyfw.fujian.gov.cn/business/detail?name=%E5%8F%B0%E6%B9%BE%E5%B0%8F%E9%95%87%E6%8F%90%E5%8D%87%E6%94%B9%E9%80%A0%E5%B7%A5%E7%A8%8B%EF%BC%88%E6%96%BD%E5%B7%A5%EF%BC%89%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&cid=272144&type=GCJS)
+2025-08-26 11:24:55,061 - INFO - 发现重复项目: 晋安湖东侧地块“三创”示范园-企业孵化中心项目（装修部分） (URL: https://ggzyfw.fujian.gov.cn/business/detail?name=%E6%99%8B%E5%AE%89%E6%B9%96%E4%B8%9C%E4%BE%A7%E5%9C%B0%E5%9D%97%E2%80%9C%E4%B8%89%E5%88%9B%E2%80%9D%E7%A4%BA%E8%8C%83%E5%9B%AD-%E4%BC%81%E4%B8%9A%E5%AD%B5%E5%8C%96%E4%B8%AD%E5%BF%83%E9%A1%B9%E7%9B%AE%EF%BC%88%E8%A3%85%E4%BF%AE%E9%83%A8%E5%88%86%EF%BC%89-%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&cid=272143&type=GCJS)
+2025-08-26 11:24:55,061 - INFO - 发现重复项目: 福清市龙田镇树下村2024年土地整治项目（施工） (URL: https://ggzyfw.fujian.gov.cn/business/detail?name=%E7%A6%8F%E6%B8%85%E5%B8%82%E9%BE%99%E7%94%B0%E9%95%87%E6%A0%91%E4%B8%8B%E6%9D%912024%E5%B9%B4%E5%9C%9F%E5%9C%B0%E6%95%B4%E6%B2%BB%E9%A1%B9%E7%9B%AE%EF%BC%88%E6%96%BD%E5%B7%A5%EF%BC%89-%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&cid=272139&type=GCJS)
+2025-08-26 11:24:55,061 - INFO - 发现重复项目: 安溪县医院长卿分院项目第二期二次装修工程 (URL: https://ggzyfw.fujian.gov.cn/business/detail?name=%E5%AE%89%E6%BA%AA%E5%8E%BF%E5%8C%BB%E9%99%A2%E9%95%BF%E5%8D%BF%E5%88%86%E9%99%A2%E9%A1%B9%E7%9B%AE%E7%AC%AC%E4%BA%8C%E6%9C%9F%E4%BA%8C%E6%AC%A1%E8%A3%85%E4%BF%AE%E5%B7%A5%E7%A8%8B%EF%BC%88%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A%EF%BC%89&cid=272137&type=GCJS)
+2025-08-26 11:24:55,062 - INFO - 发现重复项目: 宁德蕉城区好西乡农产品批发市场（洋中镇上坎村农产品集散中心） (URL: https://ggzyfw.fujian.gov.cn/business/detail?name=%E5%AE%81%E5%BE%B7%E8%95%89%E5%9F%8E%E5%8C%BA%E5%A5%BD%E8%A5%BF%E4%B9%A1%E5%86%9C%E4%BA%A7%E5%93%81%E6%89%B9%E5%8F%91%E5%B8%82%E5%9C%BA%EF%BC%88%E6%B4%8B%E4%B8%AD%E9%95%87%E4%B8%8A%E5%9D%8E%E6%9D%91%E5%86%9C%E4%BA%A7%E5%93%81%E9%9B%86%E6%95%A3%E4%B8%AD%E5%BF%83%EF%BC%89&cid=272127&type=GCJS)
+2025-08-26 11:24:55,062 - INFO - 发现重复项目: 美林街道湖安社区城中村治理村庄道路改造工程（施工） (URL: https://ggzyfw.fujian.gov.cn/business/detail?name=%E7%BE%8E%E6%9E%97%E8%A1%97%E9%81%93%E6%B9%96%E5%AE%89%E7%A4%BE%E5%8C%BA%E5%9F%8E%E4%B8%AD%E6%9D%91%E6%B2%BB%E7%90%86%E6%9D%91%E5%BA%84%E9%81%93%E8%B7%AF%E6%94%B9%E9%80%A0%E5%B7%A5%E7%A8%8B%EF%BC%88%E6%96%BD%E5%B7%A5%EF%BC%89&cid=272123&type=GCJS)
+2025-08-26 11:24:55,062 - INFO - 发现重复项目: 福建福海创石油化工有限公司芳烃装置优化节能改造项目高通量换热器招标公告 (URL: https://ggzyfw.fujian.gov.cn/business/detail?name=%E7%A6%8F%E5%BB%BA%E7%A6%8F%E6%B5%B7%E5%88%9B%E7%9F%B3%E6%B2%B9%E5%8C%96%E5%B7%A5%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E8%8A%B3%E7%83%83%E8%A3%85%E7%BD%AE%E4%BC%98%E5%8C%96%E8%8A%82%E8%83%BD%E6%94%B9%E9%80%A0%E9%A1%B9%E7%9B%AE%E9%AB%98%E9%80%9A%E9%87%8F%E6%8D%A2%E7%83%AD%E5%99%A8%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&cid=272121&type=GCJS)
+2025-08-26 11:24:55,063 - INFO - 发现重复项目: 政和县第一中学南门校区（高中部）建设项目方案、初步设计 (URL: https://ggzyfw.fujian.gov.cn/business/detail?name=%E6%94%BF%E5%92%8C%E5%8E%BF%E7%AC%AC%E4%B8%80%E4%B8%AD%E5%AD%A6%E5%8D%97%E9%97%A8%E6%A0%A1%E5%8C%BA%EF%BC%88%E9%AB%98%E4%B8%AD%E9%83%A8%EF%BC%89%E5%BB%BA%E8%AE%BE%E9%A1%B9%E7%9B%AE%E6%96%B9%E6%A1%88%E3%80%81%E5%88%9D%E6%AD%A5%E8%AE%BE%E8%AE%A1&cid=272119&type=GCJS)
+2025-08-26 11:24:55,063 - INFO - 发现重复项目: 片仔癀健康美妆园一期（5#~6#厂房、7#仓库、门卫一、门卫二、地下消防水池及水泵房）片仔癀健康美妆园一期（5#-6#厂房、7#仓库）电力工程 (URL: https://ggzyfw.fujian.gov.cn/business/detail?name=%E7%89%87%E4%BB%94%E7%99%80%E5%81%A5%E5%BA%B7%E7%BE%8E%E5%A6%86%E5%9B%AD%E4%B8%80%E6%9C%9F%EF%BC%885%23~6%23%E5%8E%82%E6%88%BF%E3%80%817%23%E4%BB%93%E5%BA%93%E3%80%81%E9%97%A8%E5%8D%AB%E4%B8%80%E3%80%81%E9%97%A8%E5%8D%AB%E4%BA%8C%E3%80%81%E5%9C%B0%E4%B8%8B%E6%B6%88%E9%98%B2%E6%B0%B4%E6%B1%A0%E5%8F%8A%E6%B0%B4%E6%B3%B5%E6%88%BF%EF%BC%89%E7%89%87%E4%BB%94%E7%99%80%E5%81%A5%E5%BA%B7%E7%BE%8E%E5%A6%86%E5%9B%AD%E4%B8%80%E6%9C%9F%EF%BC%885%23-6%23%E5%8E%82%E6%88%BF%E3%80%817%23%E4%BB%93%E5%BA%93%EF%BC%89%E7%94%B5%E5%8A%9B%E5%B7%A5%E7%A8%8B&cid=272114&type=GCJS)
+2025-08-26 11:24:55,063 - INFO - 发现重复项目: 长汀南大街历史文化街区保护提升项目（名城保护提升部分）建设运营一体化 (URL: https://ggzyfw.fujian.gov.cn/business/detail?name=%E9%95%BF%E6%B1%80%E5%8D%97%E5%A4%A7%E8%A1%97%E5%8E%86%E5%8F%B2%E6%96%87%E5%8C%96%E8%A1%97%E5%8C%BA%E4%BF%9D%E6%8A%A4%E6%8F%90%E5%8D%87%E9%A1%B9%E7%9B%AE%EF%BC%88%E5%90%8D%E5%9F%8E%E4%BF%9D%E6%8A%A4%E6%8F%90%E5%8D%87%E9%83%A8%E5%88%86%EF%BC%89%E5%BB%BA%E8%AE%BE%E8%BF%90%E8%90%A5%E4%B8%80%E4%BD%93%E5%8C%96&cid=272109&type=GCJS)
+2025-08-26 11:24:55,064 - INFO - 发现重复项目: 漳州台商区第一中学龙江校区（二期）施工监理招标公告 (URL: https://ggzyfw.fujian.gov.cn/business/detail?name=%E6%BC%B3%E5%B7%9E%E5%8F%B0%E5%95%86%E5%8C%BA%E7%AC%AC%E4%B8%80%E4%B8%AD%E5%AD%A6%E9%BE%99%E6%B1%9F%E6%A0%A1%E5%8C%BA%EF%BC%88%E4%BA%8C%E6%9C%9F%EF%BC%89%E6%96%BD%E5%B7%A5%E7%9B%91%E7%90%86%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&cid=272106&type=GCJS)
+2025-08-26 11:24:55,064 - INFO - 发现重复项目: 宁化县城南镇横锁村至肖家村道路硬化项目 (URL: https://ggzyfw.fujian.gov.cn/business/detail?name=%E5%AE%81%E5%8C%96%E5%8E%BF%E5%9F%8E%E5%8D%97%E9%95%87%E6%A8%AA%E9%94%81%E6%9D%91%E8%87%B3%E8%82%96%E5%AE%B6%E6%9D%91%E9%81%93%E8%B7%AF%E7%A1%AC%E5%8C%96%E9%A1%B9%E7%9B%AE&cid=272103&type=GCJS)
+2025-08-26 11:24:55,064 - INFO - 发现重复项目: 霞浦县城乡供水一体化工程七都溪渡头堰坝防渗加固项目（监理） (URL: https://ggzyfw.fujian.gov.cn/business/detail?name=%E9%9C%9E%E6%B5%A6%E5%8E%BF%E5%9F%8E%E4%B9%A1%E4%BE%9B%E6%B0%B4%E4%B8%80%E4%BD%93%E5%8C%96%E5%B7%A5%E7%A8%8B%E4%B8%83%E9%83%BD%E6%BA%AA%E6%B8%A1%E5%A4%B4%E5%A0%B0%E5%9D%9D%E9%98%B2%E6%B8%97%E5%8A%A0%E5%9B%BA%E9%A1%B9%E7%9B%AE%EF%BC%88%E7%9B%91%E7%90%86%EF%BC%89&cid=272096&type=GCJS)
+2025-08-26 11:24:55,064 - INFO - 发现重复项目: 霞浦县城乡供水一体化工程七都溪渡头堰坝防渗加固项目 (URL: https://ggzyfw.fujian.gov.cn/business/detail?name=%E9%9C%9E%E6%B5%A6%E5%8E%BF%E5%9F%8E%E4%B9%A1%E4%BE%9B%E6%B0%B4%E4%B8%80%E4%BD%93%E5%8C%96%E5%B7%A5%E7%A8%8B%E4%B8%83%E9%83%BD%E6%BA%AA%E6%B8%A1%E5%A4%B4%E5%A0%B0%E5%9D%9D%E9%98%B2%E6%B8%97%E5%8A%A0%E5%9B%BA%E9%A1%B9%E7%9B%AE&cid=272095&type=GCJS)
+2025-08-26 11:24:55,065 - INFO - 发现重复项目: 东山县行政事业单位及国有企业建筑分布式光伏资源开发项目（一期）－漳州市东山县屋顶太阳能资源开发项目工程总承包（EPC）（第二次）招标公告 (URL: https://ggzyfw.fujian.gov.cn/business/detail?name=%E4%B8%9C%E5%B1%B1%E5%8E%BF%E8%A1%8C%E6%94%BF%E4%BA%8B%E4%B8%9A%E5%8D%95%E4%BD%8D%E5%8F%8A%E5%9B%BD%E6%9C%89%E4%BC%81%E4%B8%9A%E5%BB%BA%E7%AD%91%E5%88%86%E5%B8%83%E5%BC%8F%E5%85%89%E4%BC%8F%E8%B5%84%E6%BA%90%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE%EF%BC%88%E4%B8%80%E6%9C%9F%EF%BC%89%EF%BC%8D%E6%BC%B3%E5%B7%9E%E5%B8%82%E4%B8%9C%E5%B1%B1%E5%8E%BF%E5%B1%8B%E9%A1%B6%E5%A4%AA%E9%98%B3%E8%83%BD%E8%B5%84%E6%BA%90%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE%E5%B7%A5%E7%A8%8B%E6%80%BB%E6%89%BF%E5%8C%85%EF%BC%88EPC%EF%BC%89%EF%BC%88%E7%AC%AC%E4%BA%8C%E6%AC%A1%EF%BC%89%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&cid=272093&type=GCJS)
+2025-08-26 11:24:55,065 - INFO - 发现重复项目: 福建医科大学乌山校区E教学楼装修改造项目全过程咨询 (URL: https://ggzyfw.fujian.gov.cn/business/detail?name=%E7%A6%8F%E5%BB%BA%E5%8C%BB%E7%A7%91%E5%A4%A7%E5%AD%A6%E4%B9%8C%E5%B1%B1%E6%A0%A1%E5%8C%BAE%E6%95%99%E5%AD%A6%E6%A5%BC%E8%A3%85%E4%BF%AE%E6%94%B9%E9%80%A0%E9%A1%B9%E7%9B%AE%E5%85%A8%E8%BF%87%E7%A8%8B%E5%92%A8%E8%AF%A2-%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&cid=272091&type=GCJS)
+2025-08-26 11:24:55,065 - WARNING - 第5页未提取到任何招标公告信息
+2025-08-26 11:24:55,065 - INFO - 正在关闭浏览器...
+2025-08-26 11:24:57,266 - INFO - 已将招标公告信息成功保存到: 招标公告信息_动态获取.xlsx
+2025-08-26 11:29:58,792 - INFO - 在 C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe 找到Edge浏览器
+2025-08-26 11:29:58,793 - INFO - 正在启动Edge浏览器...
+2025-08-26 11:29:59,874 - INFO - Edge浏览器启动成功
+2025-08-26 11:29:59,875 - INFO - ===== 处理第1页 =====
+2025-08-26 11:29:59,875 - INFO - 正在访问页面: https://ggzyfw.fujian.gov.cn/business/list?current=1&size=20&type=GCJS&way=0
+2025-08-26 11:30:27,311 - INFO - 等待页面动态内容加载...
+2025-08-26 11:30:27,320 - INFO - 页面列表容器加载完成
+2025-08-26 11:30:32,328 - INFO - 页面列表项加载完成
+2025-08-26 11:30:32,334 - INFO - 成功获取第1页的动态HTML，长度: 79873 字符
+2025-08-26 11:30:32,341 - INFO - 第1页找到 20 个列表项目
+2025-08-26 11:30:32,365 - INFO - 第1页成功提取到20条招标公告信息
+2025-08-26 11:30:32,365 - INFO - 等待2.28秒后继续处理第2页...
+2025-08-26 11:30:34,645 - INFO - ===== 处理第2页 =====
+2025-08-26 11:30:34,646 - INFO - 尝试通过点击分页按钮访问第2页
+2025-08-26 11:30:34,654 - INFO - 分页组件已加载
+2025-08-26 11:30:35,759 - INFO - 已点击第2页按钮
+2025-08-26 11:30:38,759 - INFO - 等待页面动态内容加载...
+2025-08-26 11:30:38,765 - INFO - 页面列表容器加载完成
+2025-08-26 11:30:43,771 - INFO - 页面列表项加载完成
+2025-08-26 11:30:43,776 - INFO - 成功获取第2页的动态HTML，长度: 78666 字符
+2025-08-26 11:30:43,781 - INFO - 第2页找到 20 个列表项目
+2025-08-26 11:30:43,801 - INFO - 第2页成功提取到20条招标公告信息
+2025-08-26 11:30:43,802 - INFO - 等待2.90秒后继续处理第3页...
+2025-08-26 11:30:46,698 - INFO - ===== 处理第3页 =====
+2025-08-26 11:30:46,698 - INFO - 尝试通过点击分页按钮访问第3页
+2025-08-26 11:30:46,703 - INFO - 分页组件已加载
+2025-08-26 11:30:47,750 - INFO - 已点击第3页按钮
+2025-08-26 11:30:50,751 - INFO - 等待页面动态内容加载...
+2025-08-26 11:30:50,756 - INFO - 页面列表容器加载完成
+2025-08-26 11:30:55,761 - INFO - 页面列表项加载完成
+2025-08-26 11:30:55,766 - INFO - 成功获取第3页的动态HTML，长度: 78449 字符
+2025-08-26 11:30:55,772 - INFO - 第3页找到 20 个列表项目
+2025-08-26 11:30:55,793 - INFO - 第3页成功提取到20条招标公告信息
+2025-08-26 11:30:55,793 - INFO - 等待2.92秒后继续处理第4页...
+2025-08-26 11:30:58,710 - INFO - ===== 处理第4页 =====
+2025-08-26 11:30:58,711 - INFO - 尝试通过点击分页按钮访问第4页
+2025-08-26 11:30:58,716 - INFO - 分页组件已加载
+2025-08-26 11:30:59,764 - INFO - 已点击第4页按钮
+2025-08-26 11:31:02,765 - INFO - 等待页面动态内容加载...
+2025-08-26 11:31:02,771 - INFO - 页面列表容器加载完成
+2025-08-26 11:31:07,777 - INFO - 页面列表项加载完成
+2025-08-26 11:31:07,782 - INFO - 成功获取第4页的动态HTML，长度: 77963 字符
+2025-08-26 11:31:07,787 - INFO - 第4页找到 20 个列表项目
+2025-08-26 11:31:07,807 - INFO - 第4页成功提取到20条招标公告信息
+2025-08-26 11:31:07,808 - INFO - 等待2.25秒后继续处理第5页...
+2025-08-26 11:31:10,057 - INFO - ===== 处理第5页 =====
+2025-08-26 11:31:10,057 - INFO - 尝试通过点击分页按钮访问第5页
+2025-08-26 11:31:10,063 - INFO - 分页组件已加载
+2025-08-26 11:31:11,111 - INFO - 已点击第5页按钮
+2025-08-26 11:31:14,112 - INFO - 等待页面动态内容加载...
+2025-08-26 11:31:14,117 - INFO - 页面列表容器加载完成
+2025-08-26 11:31:19,123 - INFO - 页面列表项加载完成
+2025-08-26 11:31:19,129 - INFO - 成功获取第5页的动态HTML，长度: 79392 字符
+2025-08-26 11:31:19,134 - INFO - 第5页找到 20 个列表项目
+2025-08-26 11:31:19,154 - INFO - 第5页成功提取到20条招标公告信息
+2025-08-26 11:31:19,154 - INFO - 正在关闭浏览器...
+2025-08-26 11:31:21,347 - INFO - 已将招标公告信息成功保存到: 招标公告信息_动态获取.xlsx
+2025-08-26 11:40:05,715 - INFO - 在 C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe 找到Edge浏览器
+2025-08-26 11:40:05,715 - INFO - 正在启动Edge浏览器...
+2025-08-26 11:40:06,792 - INFO - Edge浏览器启动成功
+2025-08-26 11:40:06,793 - INFO - ===== 处理第1页 =====
+2025-08-26 11:40:06,793 - INFO - 正在访问页面: https://ggzyfw.fujian.gov.cn/business/list?current=1&size=20&type=GCJS&way=0
+2025-08-26 11:40:13,963 - INFO - 等待页面动态内容加载...
+2025-08-26 11:40:13,971 - INFO - 页面列表容器加载完成
+2025-08-26 11:40:18,979 - INFO - 页面列表项加载完成
+2025-08-26 11:40:18,985 - INFO - 成功获取第1页的动态HTML，长度: 80084 字符
+2025-08-26 11:40:18,993 - INFO - 第1页找到 20 个列表项目
+2025-08-26 11:40:19,018 - INFO - 第1页成功提取到20条招标公告信息
+2025-08-26 11:40:19,018 - INFO - 等待2.52秒后继续处理第2页...
+2025-08-26 11:40:21,543 - INFO - ===== 处理第2页 =====
+2025-08-26 11:40:21,544 - INFO - 尝试通过点击分页按钮访问第2页
+2025-08-26 11:40:21,551 - INFO - 分页组件已加载
+2025-08-26 11:40:22,606 - INFO - 已点击第2页按钮
+2025-08-26 11:40:25,608 - INFO - 等待页面动态内容加载...
+2025-08-26 11:40:25,613 - INFO - 页面列表容器加载完成
+2025-08-26 11:40:30,619 - INFO - 页面列表项加载完成
+2025-08-26 11:40:30,624 - INFO - 成功获取第2页的动态HTML，长度: 78877 字符
+2025-08-26 11:40:30,629 - INFO - 第2页找到 20 个列表项目
+2025-08-26 11:40:30,650 - INFO - 第2页成功提取到20条招标公告信息
+2025-08-26 11:40:30,650 - INFO - 等待2.44秒后继续处理第3页...
+2025-08-26 11:40:33,094 - INFO - ===== 处理第3页 =====
+2025-08-26 11:40:33,095 - INFO - 尝试通过点击分页按钮访问第3页
+2025-08-26 11:40:33,101 - INFO - 分页组件已加载
+2025-08-26 11:40:34,147 - INFO - 已点击第3页按钮
+2025-08-26 11:40:37,148 - INFO - 等待页面动态内容加载...
+2025-08-26 11:40:37,153 - INFO - 页面列表容器加载完成
+2025-08-26 11:40:42,159 - INFO - 页面列表项加载完成
+2025-08-26 11:40:42,164 - INFO - 成功获取第3页的动态HTML，长度: 78660 字符
+2025-08-26 11:40:42,169 - INFO - 第3页找到 20 个列表项目
+2025-08-26 11:40:42,190 - INFO - 第3页成功提取到20条招标公告信息
+2025-08-26 11:40:42,190 - INFO - 等待2.00秒后继续处理第4页...
+2025-08-26 11:40:44,195 - INFO - ===== 处理第4页 =====
+2025-08-26 11:40:44,195 - INFO - 尝试通过点击分页按钮访问第4页
+2025-08-26 11:40:44,200 - INFO - 分页组件已加载
+2025-08-26 11:40:45,249 - INFO - 已点击第4页按钮
+2025-08-26 11:40:48,250 - INFO - 等待页面动态内容加载...
+2025-08-26 11:40:48,255 - INFO - 页面列表容器加载完成
+2025-08-26 11:40:53,261 - INFO - 页面列表项加载完成
+2025-08-26 11:40:53,266 - INFO - 成功获取第4页的动态HTML，长度: 78174 字符
+2025-08-26 11:40:53,271 - INFO - 第4页找到 20 个列表项目
+2025-08-26 11:40:53,292 - INFO - 第4页成功提取到20条招标公告信息
+2025-08-26 11:40:53,292 - INFO - 等待2.14秒后继续处理第5页...
+2025-08-26 11:40:55,431 - INFO - ===== 处理第5页 =====
+2025-08-26 11:40:55,432 - INFO - 尝试通过点击分页按钮访问第5页
+2025-08-26 11:40:55,437 - INFO - 分页组件已加载
+2025-08-26 11:40:56,486 - INFO - 已点击第5页按钮
+2025-08-26 11:40:59,487 - INFO - 等待页面动态内容加载...
+2025-08-26 11:40:59,492 - INFO - 页面列表容器加载完成
+2025-08-26 11:41:04,499 - INFO - 页面列表项加载完成
+2025-08-26 11:41:04,504 - INFO - 成功获取第5页的动态HTML，长度: 79603 字符
+2025-08-26 11:41:04,509 - INFO - 第5页找到 20 个列表项目
+2025-08-26 11:41:04,530 - INFO - 第5页成功提取到20条招标公告信息
+2025-08-26 11:41:04,530 - INFO - 正在关闭浏览器...
+2025-08-26 11:41:06,713 - INFO - 已将招标公告信息成功保存到: 招标公告信息_动态获取.xlsx
+2025-08-26 11:47:58,075 - INFO - 在 C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe 找到Edge浏览器
+2025-08-26 11:47:58,075 - INFO - 正在启动Edge浏览器...
+2025-08-26 11:47:59,165 - INFO - Edge浏览器启动成功
+2025-08-26 11:47:59,166 - INFO - ===== 处理第1页 =====
+2025-08-26 11:47:59,166 - INFO - 正在访问页面: https://ggzyfw.fujian.gov.cn/business/list?current=1&size=20&type=GCJS&way=0
+2025-08-26 11:48:26,979 - INFO - 等待页面动态内容加载...
+2025-08-26 11:48:26,981 - WARNING - 等待列表容器超时: Message: tab crashed
+  (Session info: MicrosoftEdge=139.0.3405.111)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff7b3a9e755+22117]
+	(No symbol) [0x0x7ff7b39eedd0]
+	(No symbol) [0x0x7ff7b37bcdb0]
+	(No symbol) [0x0x7ff7b37ae01d]
+	(No symbol) [0x0x7ff7b37ac078]
+	(No symbol) [0x0x7ff7b37ac82f]
+	(No symbol) [0x0x7ff7b37b8342]
+	(No symbol) [0x0x7ff7b37cb16d]
+	(No symbol) [0x0x7ff7b37d129a]
+	(No symbol) [0x0x7ff7b37ad1d8]
+	(No symbol) [0x0x7ff7b37acf19]
+	(No symbol) [0x0x7ff7b37cabd9]
+	(No symbol) [0x0x7ff7b3847585]
+	(No symbol) [0x0x7ff7b382a553]
+	(No symbol) [0x0x7ff7b37feb86]
+	(No symbol) [0x0x7ff7b37fde11]
+	(No symbol) [0x0x7ff7b37fe9b3]
+	(No symbol) [0x0x7ff7b38f907d]
+	(No symbol) [0x0x7ff7b3905fe8]
+	GetHandleVerifier [0x0x7ff7b3b7f247+942423]
+	GetHandleVerifier [0x0x7ff7b3b881f1+979201]
+	(No symbol) [0x0x7ff7b39fc381]
+	(No symbol) [0x0x7ff7b39f4d34]
+	(No symbol) [0x0x7ff7b39f4e83]
+	(No symbol) [0x0x7ff7b39e6fe6]
+	BaseThreadInitThunk [0x0x7ff84c107374+20]
+	RtlUserThreadStart [0x0x7ff84d83cc91+33]
+
+2025-08-26 11:49:02,822 - INFO - 在 C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe 找到Edge浏览器
+2025-08-26 11:49:02,822 - INFO - 正在启动Edge浏览器...
+2025-08-26 11:49:03,902 - INFO - Edge浏览器启动成功
+2025-08-26 11:49:03,903 - INFO - ===== 处理第1页 =====
+2025-08-26 11:49:03,903 - INFO - 正在访问页面: https://ggzyfw.fujian.gov.cn/business/list?current=1&size=20&type=GCJS&way=0
+2025-08-26 11:49:31,512 - INFO - 等待页面动态内容加载...
+2025-08-26 11:49:31,520 - INFO - 页面列表容器加载完成
+2025-08-26 11:49:36,528 - INFO - 页面列表项加载完成
+2025-08-26 11:49:36,534 - INFO - 成功获取第1页的动态HTML，长度: 79873 字符
+2025-08-26 11:49:36,541 - INFO - 第1页找到 20 个列表项目
+2025-08-26 11:49:36,565 - INFO - 第1页成功提取到20条招标公告信息
+2025-08-26 11:49:36,565 - INFO - 等待2.97秒后继续处理第2页...
+2025-08-26 11:49:39,539 - INFO - ===== 处理第2页 =====
+2025-08-26 11:49:39,539 - INFO - 尝试通过点击分页按钮访问第2页
+2025-08-26 11:49:39,547 - INFO - 分页组件已加载
+2025-08-26 11:49:40,601 - INFO - 已点击第2页按钮
+2025-08-26 11:49:43,602 - INFO - 等待页面动态内容加载...
+2025-08-26 11:49:43,607 - INFO - 页面列表容器加载完成
+2025-08-26 11:49:48,614 - INFO - 页面列表项加载完成
+2025-08-26 11:49:48,619 - INFO - 成功获取第2页的动态HTML，长度: 78666 字符
+2025-08-26 11:49:48,624 - INFO - 第2页找到 20 个列表项目
+2025-08-26 11:49:48,644 - INFO - 第2页成功提取到20条招标公告信息
+2025-08-26 11:49:48,644 - INFO - 等待2.40秒后继续处理第3页...
+2025-08-26 11:49:51,048 - INFO - ===== 处理第3页 =====
+2025-08-26 11:49:51,048 - INFO - 尝试通过点击分页按钮访问第3页
+2025-08-26 11:49:51,055 - INFO - 分页组件已加载
+2025-08-26 11:49:52,102 - INFO - 已点击第3页按钮
+2025-08-26 11:49:55,102 - INFO - 等待页面动态内容加载...
+2025-08-26 11:49:55,109 - INFO - 页面列表容器加载完成
+2025-08-26 11:50:00,116 - INFO - 页面列表项加载完成
+2025-08-26 11:50:00,121 - INFO - 成功获取第3页的动态HTML，长度: 78449 字符
+2025-08-26 11:50:00,125 - INFO - 第3页找到 20 个列表项目
+2025-08-26 11:50:00,146 - INFO - 第3页成功提取到20条招标公告信息
+2025-08-26 11:50:00,146 - INFO - 等待2.10秒后继续处理第4页...
+2025-08-26 11:50:02,252 - INFO - ===== 处理第4页 =====
+2025-08-26 11:50:02,252 - INFO - 尝试通过点击分页按钮访问第4页
+2025-08-26 11:50:02,258 - INFO - 分页组件已加载
+2025-08-26 11:50:03,312 - INFO - 已点击第4页按钮
+2025-08-26 11:50:06,313 - INFO - 等待页面动态内容加载...
+2025-08-26 11:50:06,320 - INFO - 页面列表容器加载完成
+2025-08-26 11:50:11,326 - INFO - 页面列表项加载完成
+2025-08-26 11:50:11,331 - INFO - 成功获取第4页的动态HTML，长度: 77963 字符
+2025-08-26 11:50:11,336 - INFO - 第4页找到 20 个列表项目
+2025-08-26 11:50:11,357 - INFO - 第4页成功提取到20条招标公告信息
+2025-08-26 11:50:11,357 - INFO - 等待2.52秒后继续处理第5页...
+2025-08-26 11:50:13,882 - INFO - ===== 处理第5页 =====
+2025-08-26 11:50:13,883 - INFO - 尝试通过点击分页按钮访问第5页
+2025-08-26 11:50:13,889 - INFO - 分页组件已加载
+2025-08-26 11:50:14,971 - INFO - 已点击第5页按钮
+2025-08-26 11:50:17,971 - INFO - 等待页面动态内容加载...
+2025-08-26 11:50:17,977 - INFO - 页面列表容器加载完成
+2025-08-26 11:50:22,983 - INFO - 页面列表项加载完成
+2025-08-26 11:50:22,988 - INFO - 成功获取第5页的动态HTML，长度: 79392 字符
+2025-08-26 11:50:22,993 - INFO - 第5页找到 20 个列表项目
+2025-08-26 11:50:23,013 - INFO - 第5页成功提取到20条招标公告信息
+2025-08-26 11:50:23,013 - INFO - 正在关闭浏览器...
+2025-08-26 11:50:25,206 - INFO - 已将招标公告信息成功保存到: 招标公告信息_动态获取.xlsx
+2025-08-26 11:50:45,750 - INFO - 在 C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe 找到Edge浏览器
+2025-08-26 11:50:45,750 - INFO - 正在启动Edge浏览器...
+2025-08-26 11:50:46,826 - INFO - Edge浏览器启动成功
+2025-08-26 11:50:46,827 - INFO - ===== 处理第1页 =====
+2025-08-26 11:50:46,827 - INFO - 正在访问页面: https://ggzyfw.fujian.gov.cn/business/list?current=1&size=20&type=GCJS&way=0
+2025-08-26 11:51:29,378 - INFO - 等待页面动态内容加载...
+2025-08-26 11:51:29,386 - INFO - 页面列表容器加载完成
+2025-08-26 11:51:34,396 - INFO - 页面列表项加载完成
+2025-08-26 11:51:34,402 - INFO - 成功获取第1页的动态HTML，长度: 79873 字符
+2025-08-26 11:51:34,408 - INFO - 第1页找到 20 个列表项目
+2025-08-26 11:51:34,432 - INFO - 第1页成功提取到20条招标公告信息
+2025-08-26 11:51:34,433 - INFO - 等待2.70秒后继续处理第2页...
+2025-08-26 11:51:37,130 - INFO - ===== 处理第2页 =====
+2025-08-26 11:51:37,131 - INFO - 尝试通过点击分页按钮访问第2页
+2025-08-26 11:51:37,141 - INFO - 分页组件已加载
+2025-08-26 11:51:38,194 - INFO - 已点击第2页按钮
+2025-08-26 11:51:41,194 - INFO - 等待页面动态内容加载...
+2025-08-26 11:51:41,200 - INFO - 页面列表容器加载完成
+2025-08-26 11:51:46,208 - INFO - 页面列表项加载完成
+2025-08-26 11:51:46,213 - INFO - 成功获取第2页的动态HTML，长度: 78666 字符
+2025-08-26 11:51:46,218 - INFO - 第2页找到 20 个列表项目
+2025-08-26 11:51:46,238 - INFO - 第2页成功提取到20条招标公告信息
+2025-08-26 11:51:46,238 - INFO - 等待2.60秒后继续处理第3页...
+2025-08-26 11:51:48,840 - INFO - ===== 处理第3页 =====
+2025-08-26 11:51:48,840 - INFO - 尝试通过点击分页按钮访问第3页
+2025-08-26 11:51:48,848 - INFO - 分页组件已加载
+2025-08-26 11:51:49,937 - INFO - 已点击第3页按钮
+2025-08-26 11:51:52,937 - INFO - 等待页面动态内容加载...
+2025-08-26 11:51:52,943 - INFO - 页面列表容器加载完成
+2025-08-26 11:51:57,950 - INFO - 页面列表项加载完成
+2025-08-26 11:51:57,956 - INFO - 成功获取第3页的动态HTML，长度: 78449 字符
+2025-08-26 11:51:57,961 - INFO - 第3页找到 20 个列表项目
+2025-08-26 11:51:57,982 - INFO - 第3页成功提取到20条招标公告信息
+2025-08-26 11:51:57,982 - INFO - 等待2.46秒后继续处理第4页...
+2025-08-26 11:52:00,448 - INFO - ===== 处理第4页 =====
+2025-08-26 11:52:00,448 - INFO - 尝试通过点击分页按钮访问第4页
+2025-08-26 11:52:00,455 - INFO - 分页组件已加载
+2025-08-26 11:52:01,502 - INFO - 已点击第4页按钮
+2025-08-26 11:52:04,503 - INFO - 等待页面动态内容加载...
+2025-08-26 11:52:04,509 - INFO - 页面列表容器加载完成
+2025-08-26 11:52:09,515 - INFO - 页面列表项加载完成
+2025-08-26 11:52:09,520 - INFO - 成功获取第4页的动态HTML，长度: 77963 字符
+2025-08-26 11:52:09,525 - INFO - 第4页找到 20 个列表项目
+2025-08-26 11:52:09,545 - INFO - 第4页成功提取到20条招标公告信息
+2025-08-26 11:52:09,546 - INFO - 等待2.49秒后继续处理第5页...
+2025-08-26 11:52:12,034 - INFO - ===== 处理第5页 =====
+2025-08-26 11:52:12,035 - INFO - 尝试通过点击分页按钮访问第5页
+2025-08-26 11:52:12,042 - INFO - 分页组件已加载
+2025-08-26 11:52:13,088 - INFO - 已点击第5页按钮
+2025-08-26 11:52:16,089 - INFO - 等待页面动态内容加载...
+2025-08-26 11:52:16,095 - INFO - 页面列表容器加载完成
+2025-08-26 11:52:21,101 - INFO - 页面列表项加载完成
+2025-08-26 11:52:21,106 - INFO - 成功获取第5页的动态HTML，长度: 79392 字符
+2025-08-26 11:52:21,111 - INFO - 第5页找到 20 个列表项目
+2025-08-26 11:52:21,131 - INFO - 第5页成功提取到20条招标公告信息
+2025-08-26 11:52:21,132 - INFO - 正在关闭浏览器...
+2025-08-26 11:52:23,320 - INFO - 已将招标公告信息成功保存到: 招标公告信息_动态获取.xlsx
+2025-08-26 12:01:09,461 - INFO - 成功加载配置文件: C:\Users\ZGN\Desktop\basee\config.ini
+2025-08-26 12:01:09,462 - INFO - 在 C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe 找到Edge浏览器
+2025-08-26 12:01:09,462 - INFO - 正在启动Edge浏览器...
+2025-08-26 12:01:10,546 - INFO - Edge浏览器启动成功
+2025-08-26 12:01:10,547 - INFO - ===== 处理第1页 =====
+2025-08-26 12:01:10,547 - INFO - 正在访问页面: https://ggzyfw.fujian.gov.cn/business/list?current=1&size=20&type=GCJS&way=0
+2025-08-26 12:01:19,994 - INFO - 等待页面动态内容加载...
+2025-08-26 12:01:20,002 - INFO - 页面列表容器加载完成
+2025-08-26 12:01:25,010 - INFO - 页面列表项加载完成
+2025-08-26 12:01:25,017 - INFO - 成功获取第1页的动态HTML，长度: 80084 字符
+2025-08-26 12:01:25,025 - INFO - 第1页找到 20 个列表项目
+2025-08-26 12:01:25,050 - INFO - 第1页成功提取到20条招标公告信息
+2025-08-26 12:01:25,050 - INFO - 正在关闭浏览器...
+2025-08-26 12:01:27,230 - INFO - 已将招标公告信息成功保存到: 招标公告信息_动态获取.xlsx
